@@ -26,10 +26,8 @@ It was used to:
 - **Track progress** through the internal selection round, one folder per member and per tutorial.
 - **Store evidence** such as benchmark screenshots, decision logs, failure logs, and results.
 - **Automate cluster work** with Ansible playbooks that provision nodes and build and run HPL (High Performance Linpack).
-- **Write guides** for the current distro and software versions, so the next person does not repeat our mistakes.
+- **Write guides** for the current distro and software versions.
 - **Document the Collab Agent project**, the 10-week CSIR/CHPC project that ran alongside the cluster work.
-
-If you are a future team, a judge, or just curious about how a student cluster team prepares, this repo is meant to be readable from the top down.
 
 ---
 
